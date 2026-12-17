@@ -20,7 +20,8 @@ Most creative reviews ask "is it good?". This asks a harder question: "would any
    * Copy test: masked text plus a neutral description of the visual.
    * Image test: masked images only, no text.
 6. **Score.** Run [score.py](score.py). An ad counts as **recognised** when the guess is correct at 60% confidence or higher. Correct but unsure guesses are reported, not counted.
-7. **Read the cues.** The judge names the cue it used for each ad. Group by brand to see what actually carries the brand: a line, a colour, a price device, a product shape.
+7. **Compare the two runs.** A brand found from copy but not from images lives in its words. The reverse means it lives in its product or visual style. See [examples/cars.md](examples/cars.md).
+8. **Read the cues.** The judge names the cue it used for each ad. Group by brand to see what actually carries the brand: a line, a colour, a price device, a product shape.
 
 ## Run it
 
@@ -53,7 +54,8 @@ python score.py sample/answer_key.csv out/guesses_copy.json
 | `score.py` | Per brand table: correct, recognised, top cue |
 | `template/visual.html` | 1080x1350 results card, render with headless Chrome |
 | `sample/` | Format examples with invented ads |
-| `examples/mattress.md` | A worked example, brands anonymised |
+| `examples/cars.md` | Copy versus image, brands anonymised |
+| `examples/mattress.md` | Copy only, brands anonymised |
 
 ## Input format
 
@@ -80,6 +82,7 @@ python score.py sample/answer_key.csv out/guesses_copy.json
 
 | Category | Ads | Brands | Copy test, recognised | Image test, recognised |
 |---|---|---|---|---|
+| Cars (AU) | 48 | 8 | 32/48 (45 correct) | 17/48 (32 correct) |
 | Mattress in a box (AU) | 36 | 5 | 23/36 (30 correct) | not run |
 
 Brand names are left out on purpose. The point is the method.
