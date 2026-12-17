@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- 1080x1350 results card. Edit the rows, then render:
+google-chrome --headless=new --no-sandbox --hide-scrollbars --allow-file-access-from-files \
+  --window-size=1080,1350 --screenshot=card.png file://$PWD/template/visual.html
+Fonts: Instrument Serif (Google Fonts, OFL) and Inter. -->
+<html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;600&display=swap');
+:root{--paper:#F2EEE6;--ink:#141414;--accent:#D9FF3F}
+html,body{margin:0;width:1080px;height:1350px;background:var(--paper);color:var(--ink);font-family:Inter,sans-serif}
+.wrap{padding:110px 90px}
+.kicker{font-size:19px;font-weight:600;letter-spacing:2.5px}
+.bar{width:64px;height:6px;background:var(--accent);margin:16px 0 60px}
+h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:112px;line-height:1;margin:0}
+h1 i{display:block}
+.sub{font-size:24px;opacity:.72;margin:40px 0 60px;line-height:1.4}
+.row{display:grid;grid-template-columns:1fr auto;align-items:end;margin-bottom:34px}
+.brand{font-size:19px;font-weight:600;letter-spacing:2px}
+.cue{font-family:'Instrument Serif',serif;font-style:italic;font-size:31px;margin:6px 0 10px}
+.dots{display:flex;gap:12px}.dots span{width:46px;height:30px;background:var(--ink)}.dots span.off{background:none;outline:2px solid var(--ink);outline-offset:-2px}
+.score{font-family:'Instrument Serif',serif;font-size:44px}
+.foot{position:absolute;bottom:80px;left:90px;font-size:17px;opacity:.6}
+</style></head><body><div class="wrap">
+<div class="kicker">A BLIND TEST, RUN BY AN AI AGENT</div><div class="bar"></div>
+<h1>We hid the names.<i>It still knew.</i></h1>
+<div class="sub">36 live ads. Brand and product names removed.<br>What gave each brand away:</div>
+
+<div class="row"><div><div class="brand">BRAND A</div><div class="cue">The price per night</div>
+<div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+<div class="score">6/6</div></div>
+
+<div class="row"><div><div class="brand">BRAND B</div><div class="cue">None found</div>
+<div class="dots"><span></span><span></span><span class="off"></span><span class="off"></span><span class="off"></span><span class="off"></span></div></div>
+<div class="score">2/6</div></div>
+
+</div><div class="foot">Filled box: named correctly at 60% confidence or more.</div></body></html>

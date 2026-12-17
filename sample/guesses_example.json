@@ -1,0 +1,5 @@
+[
+ {"id": "a01", "guess": "Brand A", "confidence": 75, "cue": "100 night trial with free pickup"},
+ {"id": "a02", "guess": "Brand C", "confidence": 30, "cue": "none"},
+ {"id": "a03", "guess": "Brand C", "confidence": 85, "cue": "price per night"}
+]

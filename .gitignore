@@ -1,0 +1,7 @@
+out/
+shots/
+masked/
+data/
+*.jpg
+!sample/*.jpg
+.env
